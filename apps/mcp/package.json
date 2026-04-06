@@ -12,7 +12,12 @@
     "start:stdio": "node dist/stdio.js",
     "lint": "tsc --noEmit"
   },
-  "keywords": ["mcp", "model-context-protocol", "generative-ui", "design-system"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "generative-ui",
+    "design-system"
+  ],
   "author": "CopilotKit",
   "license": "MIT",
   "dependencies": {
